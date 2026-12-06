@@ -33,7 +33,7 @@ const RAW_RUNTIME_STATE =
           ["@types/react", "npm:19.2.17"],\
           ["cors", "npm:2.8.6"],\
           ["isomorphic-unfetch", "npm:4.0.2"],\
-          ["next", "virtual:835533e4f0859000cd3a12f9dde3e5564180672b421be82ad79707cfe65289a8fb2be86650ebb147a3246152a2b521e3b66e432d28c52755653196e7b20c52b8#npm:15.5.24"],\
+          ["next", "virtual:835533e4f0859000cd3a12f9dde3e5564180672b421be82ad79707cfe65289a8fb2be86650ebb147a3246152a2b521e3b66e432d28c52755653196e7b20c52b8#npm:15.5.29"],\
           ["platzi-nextjs", "workspace:."],\
           ["prettier", "npm:3.8.3"],\
           ["pretty-quick", "virtual:835533e4f0859000cd3a12f9dde3e5564180672b421be82ad79707cfe65289a8fb2be86650ebb147a3246152a2b521e3b66e432d28c52755653196e7b20c52b8#npm:4.2.2"],\
@@ -131,329 +131,329 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@img/sharp-darwin-arm64", [\
-      ["npm:0.35.5", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-darwin-arm64-npm-0.35.5-47eb938752/node_modules/@img/sharp-darwin-arm64/",\
+      ["npm:0.35.6", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-darwin-arm64-npm-0.35.6-bb75a82e0a/node_modules/@img/sharp-darwin-arm64/",\
         "packageDependencies": [\
-          ["@img/sharp-darwin-arm64", "npm:0.35.5"],\
-          ["@img/sharp-libvips-darwin-arm64", "npm:1.3.4"]\
+          ["@img/sharp-darwin-arm64", "npm:0.35.6"],\
+          ["@img/sharp-libvips-darwin-arm64", "npm:1.3.5"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-darwin-x64", [\
-      ["npm:0.35.5", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-darwin-x64-npm-0.35.5-971db0d599/node_modules/@img/sharp-darwin-x64/",\
+      ["npm:0.35.6", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-darwin-x64-npm-0.35.6-735b24156c/node_modules/@img/sharp-darwin-x64/",\
         "packageDependencies": [\
-          ["@img/sharp-darwin-x64", "npm:0.35.5"],\
-          ["@img/sharp-libvips-darwin-x64", "npm:1.3.4"]\
+          ["@img/sharp-darwin-x64", "npm:0.35.6"],\
+          ["@img/sharp-libvips-darwin-x64", "npm:1.3.5"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-freebsd-wasm32", [\
-      ["npm:0.35.5", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-freebsd-wasm32-npm-0.35.5-3a5e831ab9/node_modules/@img/sharp-freebsd-wasm32/",\
+      ["npm:0.35.6", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-freebsd-wasm32-npm-0.35.6-1c5dbb65ed/node_modules/@img/sharp-freebsd-wasm32/",\
         "packageDependencies": [\
-          ["@img/sharp-freebsd-wasm32", "npm:0.35.5"],\
-          ["@img/sharp-wasm32", "npm:0.35.5"]\
+          ["@img/sharp-freebsd-wasm32", "npm:0.35.6"],\
+          ["@img/sharp-wasm32", "npm:0.35.6"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-libvips-darwin-arm64", [\
-      ["npm:1.3.4", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-libvips-darwin-arm64-npm-1.3.4-264ee1b7a8/node_modules/@img/sharp-libvips-darwin-arm64/",\
+      ["npm:1.3.5", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-libvips-darwin-arm64-npm-1.3.5-cd339a39f2/node_modules/@img/sharp-libvips-darwin-arm64/",\
         "packageDependencies": [\
-          ["@img/sharp-libvips-darwin-arm64", "npm:1.3.4"]\
+          ["@img/sharp-libvips-darwin-arm64", "npm:1.3.5"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-libvips-darwin-x64", [\
-      ["npm:1.3.4", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-libvips-darwin-x64-npm-1.3.4-3e7e87c10a/node_modules/@img/sharp-libvips-darwin-x64/",\
+      ["npm:1.3.5", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-libvips-darwin-x64-npm-1.3.5-f8c7c73064/node_modules/@img/sharp-libvips-darwin-x64/",\
         "packageDependencies": [\
-          ["@img/sharp-libvips-darwin-x64", "npm:1.3.4"]\
+          ["@img/sharp-libvips-darwin-x64", "npm:1.3.5"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-libvips-linux-arm", [\
-      ["npm:1.3.4", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-libvips-linux-arm-npm-1.3.4-59a2023a7b/node_modules/@img/sharp-libvips-linux-arm/",\
+      ["npm:1.3.5", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-libvips-linux-arm-npm-1.3.5-76cd4a232d/node_modules/@img/sharp-libvips-linux-arm/",\
         "packageDependencies": [\
-          ["@img/sharp-libvips-linux-arm", "npm:1.3.4"]\
+          ["@img/sharp-libvips-linux-arm", "npm:1.3.5"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-libvips-linux-arm64", [\
-      ["npm:1.3.4", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-libvips-linux-arm64-npm-1.3.4-8cd948fdd3/node_modules/@img/sharp-libvips-linux-arm64/",\
+      ["npm:1.3.5", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-libvips-linux-arm64-npm-1.3.5-fb7ae255f7/node_modules/@img/sharp-libvips-linux-arm64/",\
         "packageDependencies": [\
-          ["@img/sharp-libvips-linux-arm64", "npm:1.3.4"]\
+          ["@img/sharp-libvips-linux-arm64", "npm:1.3.5"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-libvips-linux-ppc64", [\
-      ["npm:1.3.4", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-libvips-linux-ppc64-npm-1.3.4-6530e75900/node_modules/@img/sharp-libvips-linux-ppc64/",\
+      ["npm:1.3.5", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-libvips-linux-ppc64-npm-1.3.5-db7315b094/node_modules/@img/sharp-libvips-linux-ppc64/",\
         "packageDependencies": [\
-          ["@img/sharp-libvips-linux-ppc64", "npm:1.3.4"]\
+          ["@img/sharp-libvips-linux-ppc64", "npm:1.3.5"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-libvips-linux-riscv64", [\
-      ["npm:1.3.4", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-libvips-linux-riscv64-npm-1.3.4-da1e42e7de/node_modules/@img/sharp-libvips-linux-riscv64/",\
+      ["npm:1.3.5", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-libvips-linux-riscv64-npm-1.3.5-bc7b838769/node_modules/@img/sharp-libvips-linux-riscv64/",\
         "packageDependencies": [\
-          ["@img/sharp-libvips-linux-riscv64", "npm:1.3.4"]\
+          ["@img/sharp-libvips-linux-riscv64", "npm:1.3.5"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-libvips-linux-s390x", [\
-      ["npm:1.3.4", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-libvips-linux-s390x-npm-1.3.4-e8750f0ab9/node_modules/@img/sharp-libvips-linux-s390x/",\
+      ["npm:1.3.5", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-libvips-linux-s390x-npm-1.3.5-adc768d01b/node_modules/@img/sharp-libvips-linux-s390x/",\
         "packageDependencies": [\
-          ["@img/sharp-libvips-linux-s390x", "npm:1.3.4"]\
+          ["@img/sharp-libvips-linux-s390x", "npm:1.3.5"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-libvips-linux-x64", [\
-      ["npm:1.3.4", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-libvips-linux-x64-npm-1.3.4-28ab0da74d/node_modules/@img/sharp-libvips-linux-x64/",\
+      ["npm:1.3.5", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-libvips-linux-x64-npm-1.3.5-c530f5440e/node_modules/@img/sharp-libvips-linux-x64/",\
         "packageDependencies": [\
-          ["@img/sharp-libvips-linux-x64", "npm:1.3.4"]\
+          ["@img/sharp-libvips-linux-x64", "npm:1.3.5"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-libvips-linuxmusl-arm64", [\
-      ["npm:1.3.4", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-libvips-linuxmusl-arm64-npm-1.3.4-02a02e4684/node_modules/@img/sharp-libvips-linuxmusl-arm64/",\
+      ["npm:1.3.5", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-libvips-linuxmusl-arm64-npm-1.3.5-94876ed484/node_modules/@img/sharp-libvips-linuxmusl-arm64/",\
         "packageDependencies": [\
-          ["@img/sharp-libvips-linuxmusl-arm64", "npm:1.3.4"]\
+          ["@img/sharp-libvips-linuxmusl-arm64", "npm:1.3.5"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-libvips-linuxmusl-x64", [\
-      ["npm:1.3.4", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-libvips-linuxmusl-x64-npm-1.3.4-6c6d9a8c19/node_modules/@img/sharp-libvips-linuxmusl-x64/",\
+      ["npm:1.3.5", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-libvips-linuxmusl-x64-npm-1.3.5-980feeb87a/node_modules/@img/sharp-libvips-linuxmusl-x64/",\
         "packageDependencies": [\
-          ["@img/sharp-libvips-linuxmusl-x64", "npm:1.3.4"]\
+          ["@img/sharp-libvips-linuxmusl-x64", "npm:1.3.5"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-linux-arm", [\
-      ["npm:0.35.5", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-linux-arm-npm-0.35.5-fa29493e0e/node_modules/@img/sharp-linux-arm/",\
+      ["npm:0.35.6", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-linux-arm-npm-0.35.6-d869d01d13/node_modules/@img/sharp-linux-arm/",\
         "packageDependencies": [\
-          ["@img/sharp-libvips-linux-arm", "npm:1.3.4"],\
-          ["@img/sharp-linux-arm", "npm:0.35.5"]\
+          ["@img/sharp-libvips-linux-arm", "npm:1.3.5"],\
+          ["@img/sharp-linux-arm", "npm:0.35.6"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-linux-arm64", [\
-      ["npm:0.35.5", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-linux-arm64-npm-0.35.5-2b276a6b10/node_modules/@img/sharp-linux-arm64/",\
+      ["npm:0.35.6", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-linux-arm64-npm-0.35.6-d454430edc/node_modules/@img/sharp-linux-arm64/",\
         "packageDependencies": [\
-          ["@img/sharp-libvips-linux-arm64", "npm:1.3.4"],\
-          ["@img/sharp-linux-arm64", "npm:0.35.5"]\
+          ["@img/sharp-libvips-linux-arm64", "npm:1.3.5"],\
+          ["@img/sharp-linux-arm64", "npm:0.35.6"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-linux-ppc64", [\
-      ["npm:0.35.5", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-linux-ppc64-npm-0.35.5-608dc5f4b0/node_modules/@img/sharp-linux-ppc64/",\
+      ["npm:0.35.6", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-linux-ppc64-npm-0.35.6-38090a5e83/node_modules/@img/sharp-linux-ppc64/",\
         "packageDependencies": [\
-          ["@img/sharp-libvips-linux-ppc64", "npm:1.3.4"],\
-          ["@img/sharp-linux-ppc64", "npm:0.35.5"]\
+          ["@img/sharp-libvips-linux-ppc64", "npm:1.3.5"],\
+          ["@img/sharp-linux-ppc64", "npm:0.35.6"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-linux-riscv64", [\
-      ["npm:0.35.5", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-linux-riscv64-npm-0.35.5-559bc66b7b/node_modules/@img/sharp-linux-riscv64/",\
+      ["npm:0.35.6", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-linux-riscv64-npm-0.35.6-44e1857c63/node_modules/@img/sharp-linux-riscv64/",\
         "packageDependencies": [\
-          ["@img/sharp-libvips-linux-riscv64", "npm:1.3.4"],\
-          ["@img/sharp-linux-riscv64", "npm:0.35.5"]\
+          ["@img/sharp-libvips-linux-riscv64", "npm:1.3.5"],\
+          ["@img/sharp-linux-riscv64", "npm:0.35.6"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-linux-s390x", [\
-      ["npm:0.35.5", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-linux-s390x-npm-0.35.5-0f99bfb2af/node_modules/@img/sharp-linux-s390x/",\
+      ["npm:0.35.6", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-linux-s390x-npm-0.35.6-f68d8ce127/node_modules/@img/sharp-linux-s390x/",\
         "packageDependencies": [\
-          ["@img/sharp-libvips-linux-s390x", "npm:1.3.4"],\
-          ["@img/sharp-linux-s390x", "npm:0.35.5"]\
+          ["@img/sharp-libvips-linux-s390x", "npm:1.3.5"],\
+          ["@img/sharp-linux-s390x", "npm:0.35.6"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-linux-x64", [\
-      ["npm:0.35.5", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-linux-x64-npm-0.35.5-460d7b7e7e/node_modules/@img/sharp-linux-x64/",\
+      ["npm:0.35.6", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-linux-x64-npm-0.35.6-1c933bcac8/node_modules/@img/sharp-linux-x64/",\
         "packageDependencies": [\
-          ["@img/sharp-libvips-linux-x64", "npm:1.3.4"],\
-          ["@img/sharp-linux-x64", "npm:0.35.5"]\
+          ["@img/sharp-libvips-linux-x64", "npm:1.3.5"],\
+          ["@img/sharp-linux-x64", "npm:0.35.6"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-linuxmusl-arm64", [\
-      ["npm:0.35.5", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-linuxmusl-arm64-npm-0.35.5-624561c9cd/node_modules/@img/sharp-linuxmusl-arm64/",\
+      ["npm:0.35.6", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-linuxmusl-arm64-npm-0.35.6-9b2fc81d92/node_modules/@img/sharp-linuxmusl-arm64/",\
         "packageDependencies": [\
-          ["@img/sharp-libvips-linuxmusl-arm64", "npm:1.3.4"],\
-          ["@img/sharp-linuxmusl-arm64", "npm:0.35.5"]\
+          ["@img/sharp-libvips-linuxmusl-arm64", "npm:1.3.5"],\
+          ["@img/sharp-linuxmusl-arm64", "npm:0.35.6"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-linuxmusl-x64", [\
-      ["npm:0.35.5", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-linuxmusl-x64-npm-0.35.5-19d97a89a7/node_modules/@img/sharp-linuxmusl-x64/",\
+      ["npm:0.35.6", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-linuxmusl-x64-npm-0.35.6-4aaf53f36c/node_modules/@img/sharp-linuxmusl-x64/",\
         "packageDependencies": [\
-          ["@img/sharp-libvips-linuxmusl-x64", "npm:1.3.4"],\
-          ["@img/sharp-linuxmusl-x64", "npm:0.35.5"]\
+          ["@img/sharp-libvips-linuxmusl-x64", "npm:1.3.5"],\
+          ["@img/sharp-linuxmusl-x64", "npm:0.35.6"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-wasm32", [\
-      ["npm:0.35.5", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-wasm32-npm-0.35.5-c987059667/node_modules/@img/sharp-wasm32/",\
+      ["npm:0.35.6", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-wasm32-npm-0.35.6-4dc4e79b3a/node_modules/@img/sharp-wasm32/",\
         "packageDependencies": [\
           ["@emnapi/runtime", "npm:1.11.3"],\
-          ["@img/sharp-wasm32", "npm:0.35.5"]\
+          ["@img/sharp-wasm32", "npm:0.35.6"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-webcontainers-wasm32", [\
-      ["npm:0.35.5", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-webcontainers-wasm32-npm-0.35.5-db6fc3004a/node_modules/@img/sharp-webcontainers-wasm32/",\
+      ["npm:0.35.6", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-webcontainers-wasm32-npm-0.35.6-83695c5ffa/node_modules/@img/sharp-webcontainers-wasm32/",\
         "packageDependencies": [\
-          ["@img/sharp-wasm32", "npm:0.35.5"],\
-          ["@img/sharp-webcontainers-wasm32", "npm:0.35.5"]\
+          ["@img/sharp-wasm32", "npm:0.35.6"],\
+          ["@img/sharp-webcontainers-wasm32", "npm:0.35.6"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-win32-arm64", [\
-      ["npm:0.35.5", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-win32-arm64-npm-0.35.5-35c0d5d658/node_modules/@img/sharp-win32-arm64/",\
+      ["npm:0.35.6", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-win32-arm64-npm-0.35.6-dcf27670c1/node_modules/@img/sharp-win32-arm64/",\
         "packageDependencies": [\
-          ["@img/sharp-win32-arm64", "npm:0.35.5"]\
+          ["@img/sharp-win32-arm64", "npm:0.35.6"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-win32-ia32", [\
-      ["npm:0.35.5", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-win32-ia32-npm-0.35.5-ff244840c3/node_modules/@img/sharp-win32-ia32/",\
+      ["npm:0.35.6", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-win32-ia32-npm-0.35.6-dc409c033d/node_modules/@img/sharp-win32-ia32/",\
         "packageDependencies": [\
-          ["@img/sharp-win32-ia32", "npm:0.35.5"]\
+          ["@img/sharp-win32-ia32", "npm:0.35.6"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@img/sharp-win32-x64", [\
-      ["npm:0.35.5", {\
-        "packageLocation": "./.yarn/unplugged/@img-sharp-win32-x64-npm-0.35.5-e6a5ece3b1/node_modules/@img/sharp-win32-x64/",\
+      ["npm:0.35.6", {\
+        "packageLocation": "./.yarn/unplugged/@img-sharp-win32-x64-npm-0.35.6-cf55ba0a56/node_modules/@img/sharp-win32-x64/",\
         "packageDependencies": [\
-          ["@img/sharp-win32-x64", "npm:0.35.5"]\
+          ["@img/sharp-win32-x64", "npm:0.35.6"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@next/env", [\
-      ["npm:15.5.24", {\
-        "packageLocation": "../../../../../../runner/cache/others/berry/cache/@next-env-npm-15.5.24-8f4386d0c7-10c0.zip/node_modules/@next/env/",\
+      ["npm:15.5.29", {\
+        "packageLocation": "../../../../../../runner/cache/others/berry/cache/@next-env-npm-15.5.29-5710d5c040-10c0.zip/node_modules/@next/env/",\
         "packageDependencies": [\
-          ["@next/env", "npm:15.5.24"]\
+          ["@next/env", "npm:15.5.29"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@next/swc-darwin-arm64", [\
-      ["npm:15.5.24", {\
-        "packageLocation": "./.yarn/unplugged/@next-swc-darwin-arm64-npm-15.5.24-ef265ee35e/node_modules/@next/swc-darwin-arm64/",\
+      ["npm:15.5.29", {\
+        "packageLocation": "./.yarn/unplugged/@next-swc-darwin-arm64-npm-15.5.29-2326ed1489/node_modules/@next/swc-darwin-arm64/",\
         "packageDependencies": [\
-          ["@next/swc-darwin-arm64", "npm:15.5.24"]\
+          ["@next/swc-darwin-arm64", "npm:15.5.29"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@next/swc-darwin-x64", [\
-      ["npm:15.5.24", {\
-        "packageLocation": "./.yarn/unplugged/@next-swc-darwin-x64-npm-15.5.24-26ef7ce106/node_modules/@next/swc-darwin-x64/",\
+      ["npm:15.5.29", {\
+        "packageLocation": "./.yarn/unplugged/@next-swc-darwin-x64-npm-15.5.29-363d667f32/node_modules/@next/swc-darwin-x64/",\
         "packageDependencies": [\
-          ["@next/swc-darwin-x64", "npm:15.5.24"]\
+          ["@next/swc-darwin-x64", "npm:15.5.29"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@next/swc-linux-arm64-gnu", [\
-      ["npm:15.5.24", {\
-        "packageLocation": "./.yarn/unplugged/@next-swc-linux-arm64-gnu-npm-15.5.24-ca0f6fc2bf/node_modules/@next/swc-linux-arm64-gnu/",\
+      ["npm:15.5.29", {\
+        "packageLocation": "./.yarn/unplugged/@next-swc-linux-arm64-gnu-npm-15.5.29-2e6f2e637f/node_modules/@next/swc-linux-arm64-gnu/",\
         "packageDependencies": [\
-          ["@next/swc-linux-arm64-gnu", "npm:15.5.24"]\
+          ["@next/swc-linux-arm64-gnu", "npm:15.5.29"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@next/swc-linux-arm64-musl", [\
-      ["npm:15.5.24", {\
-        "packageLocation": "./.yarn/unplugged/@next-swc-linux-arm64-musl-npm-15.5.24-2ed014a8f7/node_modules/@next/swc-linux-arm64-musl/",\
+      ["npm:15.5.29", {\
+        "packageLocation": "./.yarn/unplugged/@next-swc-linux-arm64-musl-npm-15.5.29-15df4589f5/node_modules/@next/swc-linux-arm64-musl/",\
         "packageDependencies": [\
-          ["@next/swc-linux-arm64-musl", "npm:15.5.24"]\
+          ["@next/swc-linux-arm64-musl", "npm:15.5.29"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@next/swc-linux-x64-gnu", [\
-      ["npm:15.5.24", {\
-        "packageLocation": "./.yarn/unplugged/@next-swc-linux-x64-gnu-npm-15.5.24-aff9a9c3fe/node_modules/@next/swc-linux-x64-gnu/",\
+      ["npm:15.5.29", {\
+        "packageLocation": "./.yarn/unplugged/@next-swc-linux-x64-gnu-npm-15.5.29-31601be5ee/node_modules/@next/swc-linux-x64-gnu/",\
         "packageDependencies": [\
-          ["@next/swc-linux-x64-gnu", "npm:15.5.24"]\
+          ["@next/swc-linux-x64-gnu", "npm:15.5.29"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@next/swc-linux-x64-musl", [\
-      ["npm:15.5.24", {\
-        "packageLocation": "./.yarn/unplugged/@next-swc-linux-x64-musl-npm-15.5.24-e699ee3442/node_modules/@next/swc-linux-x64-musl/",\
+      ["npm:15.5.29", {\
+        "packageLocation": "./.yarn/unplugged/@next-swc-linux-x64-musl-npm-15.5.29-1ae6900a0d/node_modules/@next/swc-linux-x64-musl/",\
         "packageDependencies": [\
-          ["@next/swc-linux-x64-musl", "npm:15.5.24"]\
+          ["@next/swc-linux-x64-musl", "npm:15.5.29"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@next/swc-win32-arm64-msvc", [\
-      ["npm:15.5.24", {\
-        "packageLocation": "./.yarn/unplugged/@next-swc-win32-arm64-msvc-npm-15.5.24-0be0b6dbf3/node_modules/@next/swc-win32-arm64-msvc/",\
+      ["npm:15.5.29", {\
+        "packageLocation": "./.yarn/unplugged/@next-swc-win32-arm64-msvc-npm-15.5.29-cab998f39e/node_modules/@next/swc-win32-arm64-msvc/",\
         "packageDependencies": [\
-          ["@next/swc-win32-arm64-msvc", "npm:15.5.24"]\
+          ["@next/swc-win32-arm64-msvc", "npm:15.5.29"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@next/swc-win32-x64-msvc", [\
-      ["npm:15.5.24", {\
-        "packageLocation": "./.yarn/unplugged/@next-swc-win32-x64-msvc-npm-15.5.24-e119dba444/node_modules/@next/swc-win32-x64-msvc/",\
+      ["npm:15.5.29", {\
+        "packageLocation": "./.yarn/unplugged/@next-swc-win32-x64-msvc-npm-15.5.29-f2707dbca5/node_modules/@next/swc-win32-x64-msvc/",\
         "packageDependencies": [\
-          ["@next/swc-win32-x64-msvc", "npm:15.5.24"]\
+          ["@next/swc-win32-x64-msvc", "npm:15.5.29"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -741,25 +741,25 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["next", [\
-      ["npm:15.5.24", {\
-        "packageLocation": "../../../../../../runner/cache/others/berry/cache/next-npm-15.5.24-fb8ab4bc4a-10c0.zip/node_modules/next/",\
+      ["npm:15.5.29", {\
+        "packageLocation": "../../../../../../runner/cache/others/berry/cache/next-npm-15.5.29-cb26ab0681-10c0.zip/node_modules/next/",\
         "packageDependencies": [\
-          ["next", "npm:15.5.24"]\
+          ["next", "npm:15.5.29"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:835533e4f0859000cd3a12f9dde3e5564180672b421be82ad79707cfe65289a8fb2be86650ebb147a3246152a2b521e3b66e432d28c52755653196e7b20c52b8#npm:15.5.24", {\
-        "packageLocation": "./.yarn/__virtual__/next-virtual-c442399ab9/7/runner/cache/others/berry/cache/next-npm-15.5.24-fb8ab4bc4a-10c0.zip/node_modules/next/",\
+      ["virtual:835533e4f0859000cd3a12f9dde3e5564180672b421be82ad79707cfe65289a8fb2be86650ebb147a3246152a2b521e3b66e432d28c52755653196e7b20c52b8#npm:15.5.29", {\
+        "packageLocation": "./.yarn/__virtual__/next-virtual-5e3da6ed02/7/runner/cache/others/berry/cache/next-npm-15.5.29-cb26ab0681-10c0.zip/node_modules/next/",\
         "packageDependencies": [\
-          ["@next/env", "npm:15.5.24"],\
-          ["@next/swc-darwin-arm64", "npm:15.5.24"],\
-          ["@next/swc-darwin-x64", "npm:15.5.24"],\
-          ["@next/swc-linux-arm64-gnu", "npm:15.5.24"],\
-          ["@next/swc-linux-arm64-musl", "npm:15.5.24"],\
-          ["@next/swc-linux-x64-gnu", "npm:15.5.24"],\
-          ["@next/swc-linux-x64-musl", "npm:15.5.24"],\
-          ["@next/swc-win32-arm64-msvc", "npm:15.5.24"],\
-          ["@next/swc-win32-x64-msvc", "npm:15.5.24"],\
+          ["@next/env", "npm:15.5.29"],\
+          ["@next/swc-darwin-arm64", "npm:15.5.29"],\
+          ["@next/swc-darwin-x64", "npm:15.5.29"],\
+          ["@next/swc-linux-arm64-gnu", "npm:15.5.29"],\
+          ["@next/swc-linux-arm64-musl", "npm:15.5.29"],\
+          ["@next/swc-linux-x64-gnu", "npm:15.5.29"],\
+          ["@next/swc-linux-x64-musl", "npm:15.5.29"],\
+          ["@next/swc-win32-arm64-msvc", "npm:15.5.29"],\
+          ["@next/swc-win32-x64-msvc", "npm:15.5.29"],\
           ["@opentelemetry/api", null],\
           ["@playwright/test", null],\
           ["@swc/helpers", "npm:0.5.15"],\
@@ -771,13 +771,13 @@ const RAW_RUNTIME_STATE =
           ["@types/sass", null],\
           ["babel-plugin-react-compiler", null],\
           ["caniuse-lite", "npm:1.0.30001810"],\
-          ["next", "virtual:835533e4f0859000cd3a12f9dde3e5564180672b421be82ad79707cfe65289a8fb2be86650ebb147a3246152a2b521e3b66e432d28c52755653196e7b20c52b8#npm:15.5.24"],\
+          ["next", "virtual:835533e4f0859000cd3a12f9dde3e5564180672b421be82ad79707cfe65289a8fb2be86650ebb147a3246152a2b521e3b66e432d28c52755653196e7b20c52b8#npm:15.5.29"],\
           ["postcss", "npm:8.4.31"],\
           ["react", "npm:19.2.7"],\
           ["react-dom", "virtual:835533e4f0859000cd3a12f9dde3e5564180672b421be82ad79707cfe65289a8fb2be86650ebb147a3246152a2b521e3b66e432d28c52755653196e7b20c52b8#npm:19.2.7"],\
           ["sass", null],\
-          ["sharp", "virtual:c442399ab96682aae0766d58679315df3b6ba9787127ba42a147586e3ca058e34a0101a34bc6b69abc1a6b96cc248184b1416c9201088be6c279131c40e48a2e#npm:0.35.5"],\
-          ["styled-jsx", "virtual:c442399ab96682aae0766d58679315df3b6ba9787127ba42a147586e3ca058e34a0101a34bc6b69abc1a6b96cc248184b1416c9201088be6c279131c40e48a2e#npm:5.1.6"]\
+          ["sharp", "virtual:5e3da6ed022f2e95743af914764bdbdb9e64b8596654b11f3e055ebedc10c425bcf0993854a41eb3fe3e7590765153019e59d82fa2b97ca743324be9e62a1f52#npm:0.35.6"],\
+          ["styled-jsx", "virtual:5e3da6ed022f2e95743af914764bdbdb9e64b8596654b11f3e055ebedc10c425bcf0993854a41eb3fe3e7590765153019e59d82fa2b97ca743324be9e62a1f52#npm:5.1.6"]\
         ],\
         "packagePeers": [\
           "@opentelemetry/api",\
@@ -853,7 +853,7 @@ const RAW_RUNTIME_STATE =
           ["@types/react", "npm:19.2.17"],\
           ["cors", "npm:2.8.6"],\
           ["isomorphic-unfetch", "npm:4.0.2"],\
-          ["next", "virtual:835533e4f0859000cd3a12f9dde3e5564180672b421be82ad79707cfe65289a8fb2be86650ebb147a3246152a2b521e3b66e432d28c52755653196e7b20c52b8#npm:15.5.24"],\
+          ["next", "virtual:835533e4f0859000cd3a12f9dde3e5564180672b421be82ad79707cfe65289a8fb2be86650ebb147a3246152a2b521e3b66e432d28c52755653196e7b20c52b8#npm:15.5.29"],\
           ["platzi-nextjs", "workspace:."],\
           ["prettier", "npm:3.8.3"],\
           ["pretty-quick", "virtual:835533e4f0859000cd3a12f9dde3e5564180672b421be82ad79707cfe65289a8fb2be86650ebb147a3246152a2b521e3b66e432d28c52755653196e7b20c52b8#npm:4.2.2"],\
@@ -1077,10 +1077,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["semver", [\
-      ["npm:7.8.5", {\
-        "packageLocation": "../../../../../../runner/cache/others/berry/cache/semver-npm-7.8.5-785968bbf9-10c0.zip/node_modules/semver/",\
+      ["npm:7.8.6", {\
+        "packageLocation": "../../../../../../runner/cache/others/berry/cache/semver-npm-7.8.6-233581c96f-10c0.zip/node_modules/semver/",\
         "packageDependencies": [\
-          ["semver", "npm:7.8.5"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -1095,46 +1095,46 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["sharp", [\
-      ["npm:0.35.5", {\
-        "packageLocation": "./.yarn/unplugged/sharp-virtual-dfc6206078/node_modules/sharp/",\
+      ["npm:0.35.6", {\
+        "packageLocation": "./.yarn/unplugged/sharp-virtual-a4524b1fe3/node_modules/sharp/",\
         "packageDependencies": [\
-          ["sharp", "npm:0.35.5"]\
+          ["sharp", "npm:0.35.6"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:c442399ab96682aae0766d58679315df3b6ba9787127ba42a147586e3ca058e34a0101a34bc6b69abc1a6b96cc248184b1416c9201088be6c279131c40e48a2e#npm:0.35.5", {\
-        "packageLocation": "./.yarn/unplugged/sharp-virtual-dfc6206078/node_modules/sharp/",\
+      ["virtual:5e3da6ed022f2e95743af914764bdbdb9e64b8596654b11f3e055ebedc10c425bcf0993854a41eb3fe3e7590765153019e59d82fa2b97ca743324be9e62a1f52#npm:0.35.6", {\
+        "packageLocation": "./.yarn/unplugged/sharp-virtual-a4524b1fe3/node_modules/sharp/",\
         "packageDependencies": [\
           ["@img/colour", "npm:1.1.0"],\
-          ["@img/sharp-darwin-arm64", "npm:0.35.5"],\
-          ["@img/sharp-darwin-x64", "npm:0.35.5"],\
-          ["@img/sharp-freebsd-wasm32", "npm:0.35.5"],\
-          ["@img/sharp-libvips-darwin-arm64", "npm:1.3.4"],\
-          ["@img/sharp-libvips-darwin-x64", "npm:1.3.4"],\
-          ["@img/sharp-libvips-linux-arm", "npm:1.3.4"],\
-          ["@img/sharp-libvips-linux-arm64", "npm:1.3.4"],\
-          ["@img/sharp-libvips-linux-ppc64", "npm:1.3.4"],\
-          ["@img/sharp-libvips-linux-riscv64", "npm:1.3.4"],\
-          ["@img/sharp-libvips-linux-s390x", "npm:1.3.4"],\
-          ["@img/sharp-libvips-linux-x64", "npm:1.3.4"],\
-          ["@img/sharp-libvips-linuxmusl-arm64", "npm:1.3.4"],\
-          ["@img/sharp-libvips-linuxmusl-x64", "npm:1.3.4"],\
-          ["@img/sharp-linux-arm", "npm:0.35.5"],\
-          ["@img/sharp-linux-arm64", "npm:0.35.5"],\
-          ["@img/sharp-linux-ppc64", "npm:0.35.5"],\
-          ["@img/sharp-linux-riscv64", "npm:0.35.5"],\
-          ["@img/sharp-linux-s390x", "npm:0.35.5"],\
-          ["@img/sharp-linux-x64", "npm:0.35.5"],\
-          ["@img/sharp-linuxmusl-arm64", "npm:0.35.5"],\
-          ["@img/sharp-linuxmusl-x64", "npm:0.35.5"],\
-          ["@img/sharp-webcontainers-wasm32", "npm:0.35.5"],\
-          ["@img/sharp-win32-arm64", "npm:0.35.5"],\
-          ["@img/sharp-win32-ia32", "npm:0.35.5"],\
-          ["@img/sharp-win32-x64", "npm:0.35.5"],\
+          ["@img/sharp-darwin-arm64", "npm:0.35.6"],\
+          ["@img/sharp-darwin-x64", "npm:0.35.6"],\
+          ["@img/sharp-freebsd-wasm32", "npm:0.35.6"],\
+          ["@img/sharp-libvips-darwin-arm64", "npm:1.3.5"],\
+          ["@img/sharp-libvips-darwin-x64", "npm:1.3.5"],\
+          ["@img/sharp-libvips-linux-arm", "npm:1.3.5"],\
+          ["@img/sharp-libvips-linux-arm64", "npm:1.3.5"],\
+          ["@img/sharp-libvips-linux-ppc64", "npm:1.3.5"],\
+          ["@img/sharp-libvips-linux-riscv64", "npm:1.3.5"],\
+          ["@img/sharp-libvips-linux-s390x", "npm:1.3.5"],\
+          ["@img/sharp-libvips-linux-x64", "npm:1.3.5"],\
+          ["@img/sharp-libvips-linuxmusl-arm64", "npm:1.3.5"],\
+          ["@img/sharp-libvips-linuxmusl-x64", "npm:1.3.5"],\
+          ["@img/sharp-linux-arm", "npm:0.35.6"],\
+          ["@img/sharp-linux-arm64", "npm:0.35.6"],\
+          ["@img/sharp-linux-ppc64", "npm:0.35.6"],\
+          ["@img/sharp-linux-riscv64", "npm:0.35.6"],\
+          ["@img/sharp-linux-s390x", "npm:0.35.6"],\
+          ["@img/sharp-linux-x64", "npm:0.35.6"],\
+          ["@img/sharp-linuxmusl-arm64", "npm:0.35.6"],\
+          ["@img/sharp-linuxmusl-x64", "npm:0.35.6"],\
+          ["@img/sharp-webcontainers-wasm32", "npm:0.35.6"],\
+          ["@img/sharp-win32-arm64", "npm:0.35.6"],\
+          ["@img/sharp-win32-ia32", "npm:0.35.6"],\
+          ["@img/sharp-win32-x64", "npm:0.35.6"],\
           ["@types/node", null],\
           ["detect-libc", "npm:2.1.2"],\
-          ["semver", "npm:7.8.5"],\
-          ["sharp", "virtual:c442399ab96682aae0766d58679315df3b6ba9787127ba42a147586e3ca058e34a0101a34bc6b69abc1a6b96cc248184b1416c9201088be6c279131c40e48a2e#npm:0.35.5"]\
+          ["semver", "npm:7.8.6"],\
+          ["sharp", "virtual:5e3da6ed022f2e95743af914764bdbdb9e64b8596654b11f3e055ebedc10c425bcf0993854a41eb3fe3e7590765153019e59d82fa2b97ca743324be9e62a1f52#npm:0.35.6"]\
         ],\
         "packagePeers": [\
           "@types/node"\
@@ -1166,8 +1166,8 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:835533e4f0859000cd3a12f9dde3e5564180672b421be82ad79707cfe65289a8fb2be86650ebb147a3246152a2b521e3b66e432d28c52755653196e7b20c52b8#npm:5.1.7", {\
-        "packageLocation": "./.yarn/__virtual__/styled-jsx-virtual-af8decc6ec/7/runner/cache/others/berry/cache/styled-jsx-npm-5.1.7-d6ed76cb3c-10c0.zip/node_modules/styled-jsx/",\
+      ["virtual:5e3da6ed022f2e95743af914764bdbdb9e64b8596654b11f3e055ebedc10c425bcf0993854a41eb3fe3e7590765153019e59d82fa2b97ca743324be9e62a1f52#npm:5.1.6", {\
+        "packageLocation": "./.yarn/__virtual__/styled-jsx-virtual-3903f1c4ce/7/runner/cache/others/berry/cache/styled-jsx-npm-5.1.6-623e2e7d45-10c0.zip/node_modules/styled-jsx/",\
         "packageDependencies": [\
           ["@babel/core", null],\
           ["@types/babel-plugin-macros", null],\
@@ -1176,7 +1176,7 @@ const RAW_RUNTIME_STATE =
           ["babel-plugin-macros", null],\
           ["client-only", "npm:0.0.1"],\
           ["react", "npm:19.2.7"],\
-          ["styled-jsx", "virtual:835533e4f0859000cd3a12f9dde3e5564180672b421be82ad79707cfe65289a8fb2be86650ebb147a3246152a2b521e3b66e432d28c52755653196e7b20c52b8#npm:5.1.7"]\
+          ["styled-jsx", "virtual:5e3da6ed022f2e95743af914764bdbdb9e64b8596654b11f3e055ebedc10c425bcf0993854a41eb3fe3e7590765153019e59d82fa2b97ca743324be9e62a1f52#npm:5.1.6"]\
         ],\
         "packagePeers": [\
           "@babel/core",\
@@ -1188,8 +1188,8 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["virtual:c442399ab96682aae0766d58679315df3b6ba9787127ba42a147586e3ca058e34a0101a34bc6b69abc1a6b96cc248184b1416c9201088be6c279131c40e48a2e#npm:5.1.6", {\
-        "packageLocation": "./.yarn/__virtual__/styled-jsx-virtual-60a36c6b5d/7/runner/cache/others/berry/cache/styled-jsx-npm-5.1.6-623e2e7d45-10c0.zip/node_modules/styled-jsx/",\
+      ["virtual:835533e4f0859000cd3a12f9dde3e5564180672b421be82ad79707cfe65289a8fb2be86650ebb147a3246152a2b521e3b66e432d28c52755653196e7b20c52b8#npm:5.1.7", {\
+        "packageLocation": "./.yarn/__virtual__/styled-jsx-virtual-af8decc6ec/7/runner/cache/others/berry/cache/styled-jsx-npm-5.1.7-d6ed76cb3c-10c0.zip/node_modules/styled-jsx/",\
         "packageDependencies": [\
           ["@babel/core", null],\
           ["@types/babel-plugin-macros", null],\
@@ -1198,7 +1198,7 @@ const RAW_RUNTIME_STATE =
           ["babel-plugin-macros", null],\
           ["client-only", "npm:0.0.1"],\
           ["react", "npm:19.2.7"],\
-          ["styled-jsx", "virtual:c442399ab96682aae0766d58679315df3b6ba9787127ba42a147586e3ca058e34a0101a34bc6b69abc1a6b96cc248184b1416c9201088be6c279131c40e48a2e#npm:5.1.6"]\
+          ["styled-jsx", "virtual:835533e4f0859000cd3a12f9dde3e5564180672b421be82ad79707cfe65289a8fb2be86650ebb147a3246152a2b521e3b66e432d28c52755653196e7b20c52b8#npm:5.1.7"]\
         ],\
         "packagePeers": [\
           "@babel/core",\
