@@ -48,10 +48,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@babel/runtime", [\
-      ["npm:7.29.19", {\
-        "packageLocation": "../../../../../../runner/cache/others/berry/cache/@babel-runtime-npm-7.29.19-07679e6141-10c0.zip/node_modules/@babel/runtime/",\
+      ["npm:7.29.20", {\
+        "packageLocation": "../../../../../../runner/cache/others/berry/cache/@babel-runtime-npm-7.29.20-e31a282553-10c0.zip/node_modules/@babel/runtime/",\
         "packageDependencies": [\
-          ["@babel/runtime", "npm:7.29.19"]\
+          ["@babel/runtime", "npm:7.29.20"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -77,7 +77,7 @@ const RAW_RUNTIME_STATE =
       ["virtual:a86c5da3d4261453d15bd4f8b7442d88d07323a36fd9343744072c0e056d6d5c1359b48ecd77bd515efcb5ccf21495c63dd51c2c01154faa129fa887dd5ba32b#npm:0.63.1", {\
         "packageLocation": "./.yarn/__virtual__/@fluentui-react-component-event-listener-virtual-aff3d9dd6b/7/runner/cache/others/berry/cache/@fluentui-react-component-event-listener-npm-0.63.1-c9f86c7846-10c0.zip/node_modules/@fluentui/react-component-event-listener/",\
         "packageDependencies": [\
-          ["@babel/runtime", "npm:7.29.19"],\
+          ["@babel/runtime", "npm:7.29.20"],\
           ["@fluentui/react-component-event-listener", "virtual:a86c5da3d4261453d15bd4f8b7442d88d07323a36fd9343744072c0e056d6d5c1359b48ecd77bd515efcb5ccf21495c63dd51c2c01154faa129fa887dd5ba32b#npm:0.63.1"],\
           ["@types/react", "npm:19.2.17"],\
           ["@types/react-dom", null],\
@@ -104,7 +104,7 @@ const RAW_RUNTIME_STATE =
       ["virtual:a86c5da3d4261453d15bd4f8b7442d88d07323a36fd9343744072c0e056d6d5c1359b48ecd77bd515efcb5ccf21495c63dd51c2c01154faa129fa887dd5ba32b#npm:0.63.1", {\
         "packageLocation": "./.yarn/__virtual__/@fluentui-react-component-ref-virtual-59804bcc01/7/runner/cache/others/berry/cache/@fluentui-react-component-ref-npm-0.63.1-e73ab076ce-10c0.zip/node_modules/@fluentui/react-component-ref/",\
         "packageDependencies": [\
-          ["@babel/runtime", "npm:7.29.19"],\
+          ["@babel/runtime", "npm:7.29.20"],\
           ["@fluentui/react-component-ref", "virtual:a86c5da3d4261453d15bd4f8b7442d88d07323a36fd9343744072c0e056d6d5c1359b48ecd77bd515efcb5ccf21495c63dd51c2c01154faa129fa887dd5ba32b#npm:0.63.1"],\
           ["@types/react", "npm:19.2.17"],\
           ["@types/react-dom", null],\
@@ -553,10 +553,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["caniuse-lite", [\
-      ["npm:1.0.30001833", {\
-        "packageLocation": "../../../../../../runner/cache/others/berry/cache/caniuse-lite-npm-1.0.30001833-01df88c054-10c0.zip/node_modules/caniuse-lite/",\
+      ["npm:1.0.30001835", {\
+        "packageLocation": "../../../../../../runner/cache/others/berry/cache/caniuse-lite-npm-1.0.30001835-62f7747d4c-10c0.zip/node_modules/caniuse-lite/",\
         "packageDependencies": [\
-          ["caniuse-lite", "npm:1.0.30001833"]\
+          ["caniuse-lite", "npm:1.0.30001835"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -648,10 +648,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["ignore", [\
-      ["npm:7.0.17", {\
-        "packageLocation": "../../../../../../runner/cache/others/berry/cache/ignore-npm-7.0.17-2d3cd4d6a8-10c0.zip/node_modules/ignore/",\
+      ["npm:7.0.18", {\
+        "packageLocation": "../../../../../../runner/cache/others/berry/cache/ignore-npm-7.0.18-5fb0ab8cee-10c0.zip/node_modules/ignore/",\
         "packageDependencies": [\
-          ["ignore", "npm:7.0.17"]\
+          ["ignore", "npm:7.0.18"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -770,7 +770,7 @@ const RAW_RUNTIME_STATE =
           ["@types/react-dom", null],\
           ["@types/sass", null],\
           ["babel-plugin-react-compiler", null],\
-          ["caniuse-lite", "npm:1.0.30001833"],\
+          ["caniuse-lite", "npm:1.0.30001835"],\
           ["next", "virtual:835533e4f0859000cd3a12f9dde3e5564180672b421be82ad79707cfe65289a8fb2be86650ebb147a3246152a2b521e3b66e432d28c52755653196e7b20c52b8#npm:15.5.29"],\
           ["postcss", "npm:8.4.31"],\
           ["react", "npm:19.2.7"],\
@@ -901,7 +901,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@pkgr/core", "npm:0.2.10"],\
           ["@types/prettier", null],\
-          ["ignore", "npm:7.0.17"],\
+          ["ignore", "npm:7.0.18"],\
           ["mri", "npm:1.2.0"],\
           ["picocolors", "npm:1.1.1"],\
           ["picomatch", "npm:4.0.7"],\
@@ -1048,7 +1048,7 @@ const RAW_RUNTIME_STATE =
       ["virtual:835533e4f0859000cd3a12f9dde3e5564180672b421be82ad79707cfe65289a8fb2be86650ebb147a3246152a2b521e3b66e432d28c52755653196e7b20c52b8#npm:2.1.5", {\
         "packageLocation": "./.yarn/__virtual__/semantic-ui-react-virtual-a86c5da3d4/7/runner/cache/others/berry/cache/semantic-ui-react-npm-2.1.5-cc25214a24-10c0.zip/node_modules/semantic-ui-react/",\
         "packageDependencies": [\
-          ["@babel/runtime", "npm:7.29.19"],\
+          ["@babel/runtime", "npm:7.29.20"],\
           ["@fluentui/react-component-event-listener", "virtual:a86c5da3d4261453d15bd4f8b7442d88d07323a36fd9343744072c0e056d6d5c1359b48ecd77bd515efcb5ccf21495c63dd51c2c01154faa129fa887dd5ba32b#npm:0.63.1"],\
           ["@fluentui/react-component-ref", "virtual:a86c5da3d4261453d15bd4f8b7442d88d07323a36fd9343744072c0e056d6d5c1359b48ecd77bd515efcb5ccf21495c63dd51c2c01154faa129fa887dd5ba32b#npm:0.63.1"],\
           ["@popperjs/core", "npm:2.11.8"],\
