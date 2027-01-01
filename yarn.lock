@@ -408,12 +408,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:22.19.20":
-  version: 22.19.20
-  resolution: "@types/node@npm:22.19.20"
+"@types/node@npm:22.20.8":
+  version: 22.20.8
+  resolution: "@types/node@npm:22.20.8"
   dependencies:
     undici-types: "npm:~6.21.0"
-  checksum: 10c0/933d4466f1a498dd7c8e173af7265a53e9d410cab4a827ccc348414d5065a9a40ba7a7c994a71b3ee651188111db3b43573b830dc30a61a7489f3e6efc537bf7
+  checksum: 10c0/c94ee38f2611decd5389bfadf8198e021957cb4ff42256636b78289fc8816b5d51e7e8b30df4f685d7a415b68358736e372ca9c17551eb62687ee5dce60ca6c1
   languageName: node
   linkType: hard
 
@@ -686,7 +686,7 @@ __metadata:
   resolution: "platzi-nextjs@workspace:."
   dependencies:
     "@types/cors": "npm:2.8.19"
-    "@types/node": "npm:22.19.20"
+    "@types/node": "npm:22.20.8"
     "@types/react": "npm:19.2.17"
     cors: "npm:2.8.6"
     isomorphic-unfetch: "npm:4.0.2"
